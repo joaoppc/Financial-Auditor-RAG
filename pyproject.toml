@@ -5,9 +5,15 @@ description = ""
 authors = [
     {name = "joaoppc",email = "jppc9292@gmail.com"}
 ]
+package-mode = false
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.10,<4.0"
 dependencies = [
+    "pymupdf (>=1.26.7,<2.0.0)",
+    "langchain (>=1.2.8,<2.0.0)",
+    "langchain-community (>=0.4.1,<0.5.0)",
+    "langchain-google-genai (>=4.2.0,<5.0.0)",
+    "python-dotenv (>=1.2.1,<2.0.0)"
 ]
 
 
