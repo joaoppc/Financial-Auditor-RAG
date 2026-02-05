@@ -2,6 +2,7 @@ import fitz
 import os
 from langchain_core.documents import Document
 
+
 class FundIngestion:
     def __init__(self, data_folder="data"):
         current_dir = os.path.dirname(os.path.abspath(__file__))
@@ -31,6 +32,7 @@ class FundIngestion:
             print(f"Falha ao ler {file_name}: {e}")
             
         return documents
+    
 
 if __name__ == "__main__":
     ingestor = FundIngestion()
